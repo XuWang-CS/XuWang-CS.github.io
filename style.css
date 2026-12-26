@@ -257,7 +257,8 @@ img {
   letter-spacing: -0.02em;
 }
 
-.intro p:not(.section-label) + p:not(.section-label) {
+.intro-text + p,
+.intro .research-experience {
   max-width: 760px;
   margin: 0;
   color: var(--secondary);
@@ -267,6 +268,14 @@ img {
 
 .intro strong {
   font-weight: 700;
+}
+
+.intro .research-experience {
+  margin-top: 14px;
+}
+
+.research-experience strong {
+  color: var(--ink);
 }
 
 .news .section-heading {
@@ -819,7 +828,8 @@ img {
     line-height: 1.5;
   }
 
-  .intro p:not(.section-label) + p:not(.section-label) {
+  .intro-text + p,
+  .intro .research-experience {
     font-size: 14.5px;
   }
 
